@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\atividade18\bin\Debug\net8.0\atividade18.exe
+C:\Users\User\source\repos\atividade18\bin\Debug\net8.0\atividade18.deps.json
+C:\Users\User\source\repos\atividade18\bin\Debug\net8.0\atividade18.runtimeconfig.json
+C:\Users\User\source\repos\atividade18\bin\Debug\net8.0\atividade18.dll
+C:\Users\User\source\repos\atividade18\bin\Debug\net8.0\atividade18.pdb
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.AssemblyInfo.cs
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.dll
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\refint\atividade18.dll
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.pdb
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\atividade18.genruntimeconfig.cache
+C:\Users\User\source\repos\atividade18\obj\Debug\net8.0\ref\atividade18.dll
